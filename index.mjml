@@ -1,0 +1,50 @@
+<mjml>
+  <mj-head>
+    <mj-title>Raty 0% na kosiarkę spalinową, której nie mogłeś się doczekać</mj-title>
+  </mj-head>
+  <mj-body>
+    <mj-wrapper padding="0" background-color="#ffffff">
+
+      <mj-section padding-top="41px" padding-bottom="29px">
+        <mj-column>
+          <mj-image src="./images/logo-al-ko.png" alt="Logo AL-KO" href="https://kosiarki.alko-garden.pl/" width="178px" fluid-on-mobile="false" align="center"
+            padding="0" />
+        </mj-column>
+      </mj-section>
+
+      <mj-section padding="0">
+        <mj-group>
+          <mj-column padding="0">
+            <mj-text padding-top="0" padding-bottom="26px" color="#000000" font-size="18px" line-height="26px"
+              font-weight="400" align="center" font-family="Open Sans, sans-serif">
+              Potężny napęd, technologia <strong>MaxAirFlow</strong> i design, który robi różnicę. Wybierz kosiarkę spalinową od AL-KO.
+            </mj-text>
+            <mj-text padding-top="0" padding-bottom="38px" color="#000000" font-size="34px" line-height="38px"
+              font-weight="800" align="center" font-style="italic" text-transform="uppercase"
+              font-family="Open Sans, sans-serif">
+          Twój ogród, Twoja <br> idealna kosiarka!
+            </mj-text>
+            <mj-image src="./images/maxairflow-technology.png" alt="MaxAirFlow Technology" href="https://kosiarki.alko-garden.pl/" width="276px" fluid-on-mobile="false" align="center"
+              padding="0" />
+          </mj-column>
+        </mj-group>
+      </mj-section>
+
+      <mj-section padding-top="19px" padding-bottom="16px">
+        <mj-group>
+          <mj-column>
+            <mj-image src="./images/banner.png" alt="Banner" href="https://kosiarki.alko-garden.pl/" fluid-on-mobile="false" align="center" padding="0" />
+          </mj-column>
+        </mj-group>
+      </mj-section>
+
+      <mj-section padding-left="0px" padding-right="0px" padding-top="0" padding-bottom="44px">
+        <mj-group>
+          <mj-column padding="0">
+            <mj-image src="./images/btn.png" alt="Button" href="https://kosiarki.alko-garden.pl/" fluid-on-mobile="true" align="center" padding="0" />
+          </mj-column>
+        </mj-group>
+      </mj-section>
+    </mj-wrapper>
+  </mj-body>
+</mjml>
